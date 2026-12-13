@@ -1,0 +1,17 @@
+name: 改进建议
+description: 用一个例子说明可以帮创作者省下哪一步
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: 制作哪一类镜头或口播时遇到了什么困难？
+      description: 只用虚构的简短例子，保留私人素材在本地。
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 改进后怎样判断有用？
+    validations:
+      required: true

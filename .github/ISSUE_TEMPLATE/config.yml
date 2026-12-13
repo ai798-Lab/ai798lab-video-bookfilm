@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 会员服务与私下报告
+    url: https://ai798lab.com
+    about: 使用会员渠道私下反馈敏感问题，不要在 Issue 里提交私人资料。

@@ -1,0 +1,23 @@
+name: 复现问题
+description: 说明出错环节，使用虚构示例
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: 系统、助手和相关软件版本
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: 发生在哪一步，怎样复现？
+      description: 请省略账号、个人路径、私有书稿和完整日志。
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 希望看到什么，实际看到什么？
+    validations:
+      required: true

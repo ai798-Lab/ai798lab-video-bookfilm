@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 讲书 · 10 分钟看懂一本书"
+  short_description: "提炼一本书的核心观点，做成约 10 分钟的中文 3D 讲解短片"
+  default_prompt: "用 $ai798lab-video-bookfilm 把这本书做成约 10 分钟的 3D 讲解短片。先列出原文依据、核心观点和分镜。"
