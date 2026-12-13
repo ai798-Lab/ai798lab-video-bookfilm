@@ -1,4 +1,4 @@
-<p align="center"><a href="assets/sample.mp4"><img width="100%" src="docs/brand/cover.jpg" alt="AI 讲书 · 10 分钟看懂一本书，两座小屋之间架起书页台阶，点击打开 47 秒样片"></a></p>
+<p align="center"><a href="assets/sample.mp4"><img width="100%" src="docs/brand/cover.jpg" alt="AI 讲书 · 10 分钟看懂一本书，封面概念图，列车穿过书页折成的群山，胶片在上方展开，点击打开 47 秒样片"></a></p>
 
 <h1 align="center">AI 讲书 · 10 分钟看懂一本书</h1>
 

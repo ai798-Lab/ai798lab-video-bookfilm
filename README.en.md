@@ -1,4 +1,4 @@
-<p align="center"><a href="assets/sample.mp4"><img width="100%" src="docs/brand/cover.jpg" alt="Daylight Desk. A staircase of pages connects two miniature houses. Open the sample."></a></p>
+<p align="center"><a href="assets/sample.mp4"><img width="100%" src="docs/brand/cover.jpg" alt="Cover illustration. A train crosses a landscape made of folded pages under a ribbon of film. Open the sample."></a></p>
 
 <h1 align="center">AI Book Films · A Book in 10 Minutes</h1>
 
