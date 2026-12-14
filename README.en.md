@@ -16,9 +16,11 @@
 
 Attach a book you have permission to use. Ask for one central question, about three main ideas with references and a counterexample, then try the hardest shot. The default target is about ten minutes of finished video. Recording, building scenes and rendering take additional time. The short film here demonstrates the Daylight Desk visual style.
 
+**Free and open source** · [Download the installable ZIP](https://github.com/ai798-Lab/ai798lab-video-bookfilm/releases/latest) · [License scope](NOTICE.md)
+
 ## Start with one question
 
-When dough sticks to your fingers, do you reach for more flour? In the [fictional exercise](references/example.md), one ball of dough gets more flour while the other rests under a bowl. The next time a finger lifts, you can see what changed.
+Watch the coal cart from 00:11 to 00:23. The last piece settles before the track lifts. The [shot and sound sheet](references/example.md) explains how to show a change in value without changing the load.
 
 [Install the complete folder](INSTALL.md), open a fresh session, and attach a short passage you have permission to use. Try this prompt.
 
@@ -43,7 +45,7 @@ Record a reading before timing the shots. Produce a short test of the hardest mo
 Writing needs no rendering software. From this folder, use Python to start a new project. Existing destinations are protected.
 
 ```sh
-python3 scripts/new_book.py "../first-film" "Making Bread" --studio
+python3 scripts/new_book.py "../first-film" "My First Book" --studio
 ```
 
 - [Story](references/story.md) connects claims to pages, separates interpretation from quotation and budgets the running time.
@@ -55,4 +57,4 @@ Full production uses Blender, FFmpeg, ffprobe, Cairo and [Python packages](requi
 
 ## Access and feedback
 
-An ai798 Lab member resource. Read the [terms](LICENSE) and [font license](assets/fonts/OFL.txt). Keep manuscripts, personal audio and account details out of Issues. See [contributing](CONTRIBUTING.md) and [private reporting](SECURITY.md).
+The code, workflow and blank scene are available under [MIT](LICENSE). See the separate [media and font terms](NOTICE.md). Keep manuscripts, personal audio and account details out of Issues. See [contributing](CONTRIBUTING.md) and [private reporting](SECURITY.md).

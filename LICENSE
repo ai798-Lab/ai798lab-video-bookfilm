@@ -1,7 +1,21 @@
-AI 讲书 · 10 分钟看懂一本书 / Daylight Desk
+MIT License
 
-本资源供获得相应授权的 ai798 Lab 会员及维护团队使用。具体使用范围以所获授权及会员协议为准。访问此仓库不授予公开再分发、转售或再许可本套资源的权利。原作者及各权利人保留相应权利。
+Copyright (c) 2026 ai798 Lab
 
-随附的未来荧黑字体保留原版权声明，单独遵循 assets/fonts/OFL.txt 的 SIL Open Font License 1.1。上述会员使用范围不限制该许可已经赋予的权利。书籍、独立素材及第三方工具的权利仍归各自权利人。
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-Access is governed by the applicable ai798 Lab membership or other written authorization. This repository grants no additional permission to distribute or resell the package. The bundled Glow Sans fonts remain under SIL OFL 1.1 as set out in assets/fonts/OFL.txt. Third-party rights and licenses remain unchanged.
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

@@ -12,6 +12,8 @@
 
 <p align="center"><b>简体中文</b> · <a href="README.en.md">English</a>　｜　<a href="assets/sample.mp4">看 47 秒样片</a>　·　<a href="INSTALL.md">安装</a>　·　<a href="references/example.md">看一页分镜</a>　·　<a href="SKILL.md">制作流程</a></p>
 
+**开源免费**　[下载安装包](https://github.com/ai798-Lab/ai798lab-video-bookfilm/releases/latest) · [在 ai798 Lab 登录下载](https://ai798lab.com/skills/video-bookfilm-261213) · [MIT 许可范围](NOTICE.md)
+
 ## 给它一本书
 
 把有权使用的书稿或 PDF 交给助手，告诉它你想讲给谁听。它会先找出全书在回答的一个问题，挑出三个左右有原文依据的观点，再用「日光书桌」上的小实验演给观众看。10 分钟指目标片长。建模、配音和渲染另需时间。
@@ -22,9 +24,9 @@
 
 ## 先试一段
 
-很多讲书稿写得通顺，读起来却像在念目录。试试从「面团一粘手，你也想再撒把面粉吗？」开始。在同一张桌上放两团面，给一团补粉，让另一团歇一会儿。观众能从下一次手指抬起的动作，看出两团面的差别。
+点开样片第 11 秒。先听煤块落进车斗，再看轨道什么时候开始抬。要讲清楚同一车煤怎么就更值钱了，最要紧的是让观众看清最后一块煤已经停稳。这里有[这一镜的分镜和声音表](references/example.md)。
 
-这是随包的[虚构练习](references/example.md)。换成自己的书时，附上一段有权使用的原文，按[安装指南](INSTALL.md)装好后，把这句话交给助手。
+换成自己的书时，附上一段有权使用的原文，按[安装指南](INSTALL.md)装好后，把这句话交给助手。
 
 > 用 $ai798lab-video-bookfilm 从这段里挑一个最值得讲的问题，写成半分钟中文口播。每句话配一个看得懂的动作，写清焦点移向哪里、什么时候听见声音。标出原文依据。先只做稿子和分镜。
 
@@ -56,7 +58,7 @@
 起稿可以直接开始。初始化工程需 Python。在本技能目录执行下面一行，会新建独立工程，遇同名目录会停下。
 
 ```sh
-python3 scripts/new_book.py "../第一本书" "第一次做面包" --studio
+python3 scripts/new_book.py "../第一本书" "我的第一本书" --studio
 ```
 
 完整本地流程需要 Blender、FFmpeg、ffprobe、Cairo 和 [Python 依赖](requirements.txt)。详见[安装与试用](INSTALL.md)。样片展示成片效果。随包提供空白桌面，示例内的房屋、矿车和钟表需按新书重做。没有附带配音服务、模型账号或付费额度。
@@ -70,4 +72,4 @@ python3 scripts/new_book.py "../第一本书" "第一次做面包" --studio
 
 ## 使用与反馈
 
-ai798 Lab 会员资源。请遵守[使用范围](LICENSE)及[字体许可](assets/fonts/OFL.txt)。样片使用合成声音。只处理有权使用的书稿、配音和素材。请勿在问题反馈中上传原书、账号、授权信息或私人项目。参阅[反馈与协作](CONTRIBUTING.md)和[私下报告问题](SECURITY.md)。
+代码、流程和空白书桌按 [MIT](LICENSE) 开源，允许修改和商用。样片、品牌和字体见[素材说明](NOTICE.md)。样片使用合成声音。只处理有权使用的书稿、配音和素材。请勿在问题反馈中上传原书、账号、授权信息或私人项目。参阅[反馈与协作](CONTRIBUTING.md)和[私下报告问题](SECURITY.md)。
